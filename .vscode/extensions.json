@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "dsznajder.es7-react-js-snippets",
+    "bradlc.vscode-tailwindcss",
+    "zhuangtongfa.material-theme",
+    "PKief.material-icon-theme",
+    "formulahendry.auto-rename-tag",
+    "christian-kohler.path-intellisense",
+    "github.vscode-pull-request-github",
+    "eamodio.gitlens"
+  ]
+}
